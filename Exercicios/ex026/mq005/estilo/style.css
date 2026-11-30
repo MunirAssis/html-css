@@ -1,7 +1,4 @@
-
-
-:root{}
-
+@charset "UTF8";
 
 * {
     font-family: Arial, Helvetica, sans-serif;
@@ -10,7 +7,7 @@
 }
 
 body {
-    width: 100vw;
+    width: 99vw;
     height: 100vh;
     background-color: lightgray;
 }
@@ -25,12 +22,23 @@ header {
        padding: 10px;
     }
     
-    & nav{
+    & #btnMenu{/*Cofig botão*/
+        width: 100%;
+        background-color: lightgray;
+        padding: 10px;
+    }
+
+    & .menu{/*Cofig menu (FECHADO)*/
+        display: none;
+    }
+
+    & .menu.aberto{/*Cofig menu*/
         display: block;
         text-align: center;
+
     
         & li {
-            list-style-type: none;
+        list-style-type: none;
             
             & a{
                 display: block;
@@ -43,20 +51,21 @@ header {
                 border-top: 1px solid gray;
                 border-bottom: 1px solid gray;
             }
-
+    
             & a:hover {
                 background-color: rgb(255, 255, 255);
                 color: gray;
             }
         }
     }
+    
 }
-
 
 /*Fim da configuração de desing do Header*/
 
+
 main {
-    width: 90vw;
+    width: 90%;
     margin: auto;
     padding: 20px;
 
@@ -76,6 +85,45 @@ main {
 
 /* configuração de mobile finalizada | Mobile first */
 
-@media and (min-width: ) {
+@media screen and (min-width: 768px) {
+    header {
+        width: 100vw;
+        text-align: none;
+
+        & #btnMenu{/*Cofig botão*/
+            display: none;
+        }
+
+        & .menu{/*Cofig menu */
+            display: block;
+            text-align: left;
+
+    
+            & li {
+            list-style-type: none;
+            display: inline-block;
+            padding-bottom: 2px;
+            
+            & a{
+                    display: inline-block;
+                    background-color: lightgray;
+                    
+                    border-radius: 5px;
+                    color: white;
+                    text-decoration: none;
+                    padding: 10px;
+                }
+        
+                & a:hover {
+                    background-color: rgb(255, 255, 255);
+                    color: gray;
+                }
+            }
+        }
+
+        & .menu.aberto{
+            text-align: left;
+        }
+    }
     
 }
