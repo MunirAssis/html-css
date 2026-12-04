@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexible box</title>
+    <style>
+        div.conteiner {
+            background-color: salmon;
+            display: flex;
+            flex-direction: column-reverse;
+        }
+        div.item{
+            background-color: lightblue;
+            border: 1px solid black;
+
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<!-- main axis = eixo principal | Cross axis = Eixo secundario
+flex-direction;
+
+row:    main-axis= esquerda -> direita | cross-axis= de cima -> baixo 
+
+row-reverse:    main-axis= direita -> esquerda | cross-axis= de cima -> baixo
+/* invete o horizontal */
+
+column:  main-axis= de cima -> baixo | cross-axis= esquerda -> direita  
+
+column-reverse: main-axis= de baixo -> cima | cross-axis= da esquerda -> direita 
+
+-->
+<body>
+    <div class="conteiner">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+    </div>
+</body>
+</html>
