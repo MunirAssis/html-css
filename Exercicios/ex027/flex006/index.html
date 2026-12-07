@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+        div.container{
+            background-color: salmon;
+            height: 400px;
+            display: flex;
+            flex-flow: row wrap;
+            align-content: flex-start;
+        }
+
+        div.item{
+            background-color: lightblue;
+            border: 1px solid black;
+
+            text-align: center;
+            padding: 40px;
+        }
+    </style>
+</head>
+<!-- align content /= de align itens
+ a principal diferença entre align content e items é :
+ align content:    |  align items: 
+ alinha o conjunto | alinha o espaçamento    
+ de linhas         | dos elementos dentro da linha
+-->
+<body>
+    <div class="container">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+    </div>
+</body>
+</html>
