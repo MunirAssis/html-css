@@ -8,6 +8,7 @@
         div.container{
             background-color: salmon;
             display: flex;
+            flex-flow: row nowrap;
         }
 
         div.item{
@@ -15,18 +16,22 @@
             border: 1px solid black;
 
             text-align: center;
-            flex: auto;
+            flex-basis: 150px;
         }
     </style>
 </head>
+<!-- 
+                    Flex basis ~~ width 
+ a diferença é q basis serve como um Width somente enquando está sobrando espaço, quando a largura da tela fica menor, ele encole o conteudo para adequa-lo (quando wrap ativo, basis == width)
+ -->
 <body>
     <div class="container">
         <div class="item">A</div>
-        <div class="item">B</div>
+        <div class="item">Outro conteudo</div>
         <div class="item">C</div>
-        <div class="item">D</div>
+        <div class="item">Conteudo um pouco maior</div>
         <div class="item">E</div>
-        <div class="item">F</div>
+        <div class="item">Conteudo maior ainda, que vai ocupar mais espaço</div>
         <div class="item">G</div>
     </div>
 </body>
