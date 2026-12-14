@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox´s</title>
+    <style>
+        div.container{
+            background-color: salmon;
+            display: flex;
+            flex-flow: row nowrap;
+            
+            div.item{
+                background-color: lightblue;
+                border: 1px solid black;
+
+                text-align: center;
+            }
+            div#cxA{
+                /*flex-shrink: 4;
+                flex-grow: 1;
+                flex-basis: 200px;*/
+                flex: 1, 4, 200px;
+            }
+            div#cxB{/*
+                flex-shrink: 1;
+                flex-grow: 4;
+                flex-basis: 150px;*/
+                flex: 4, 1, 150px;
+            }
+            div#cxC{/*
+                flex-shrink: 0;
+                flex-grow: 0;
+                flex-basis: auto;*/
+                flex: 0, 0, auto;
+            }
+        }
+    </style>
+</head>
+<!-- 
+flex shrink == Pode encolher? | flex grow == Pode aumentar? 
+Flex: = grow, shrink, basis. Shorthand*
+Flex: 0,1,auto; == Padrão!
+Flex: 0, 0, auto; == flex: none; (Rigido depende do conteudo)
+Flex: 1,1,auto; == flex: auto; (Flexibilidade maxima)
+Flex: 3; == flex:3,Padrão;
+    -->
+<body>
+    <div class="container">
+        <div class="item" id="cxA">A</div>
+        <div class="item" id="cxB">B</div>
+        <div class="item" id="cxC">C</div>
+    </div>
+</body>
+</html>
