@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox´s</title>
+    <style>
+        div.container{
+            background-color: salmon;
+            display: flex;
+            flex-flow: row nowrap;
+            
+            div.item{
+                background-color: lightblue;
+                border: 1px solid black;
+
+                text-align: center;
+                flex-basis: 200px;
+            }
+            div#cxA{
+                flex-shrink: 4;
+                flex-grow: 1;
+            }
+            div#cxB{
+                flex-shrink: 1;
+                flex-grow: 4;
+            }
+            div#cxC{
+                flex-shrink: 0;
+                flex-grow: 0;
+            }
+        }
+    </style>
+</head>
+<!-- 
+flex shrink == Pode encolher? | flex grow == Pode aumentar? 
+Funcionam muito bem juntos e tambem com o flex-basis, Funcionam por proporcionalidade entre si! Exemplo: se um elemento possi flex 2 e outro 4, eles vão encolher ou aumentar ao dobro (do mesmo jeito que 1-2).
+    -->
+<body>
+    <div class="container">
+        <div class="item" id="cxA">A</div>
+        <div class="item" id="cxB">B</div>
+        <div class="item" id="cxC">C</div>
+    </div>
+</body>
+</html>
