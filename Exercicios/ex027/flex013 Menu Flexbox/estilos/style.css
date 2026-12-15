@@ -58,4 +58,31 @@ main{
     border-radius: 10px;
 }
 
+@media screen and (min-width: 768px){
+    header{
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: space-between;
 
+        h1{            
+            padding-bottom: 0px;
+            flex: 0 0 200px;
+            
+        }
+        
+        nav{
+            display: flex;
+            flex-flow: row wrap;
+            align-items: end; 
+    
+    
+            a{  
+                
+                flex: 0 0 70px;
+                padding: 5px;
+                border-radius: 5px;
+                margin: 1px;
+            }
+        }
+    }
+}
