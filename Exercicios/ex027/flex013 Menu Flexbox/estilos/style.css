@@ -34,10 +34,10 @@ header{
     
     nav{
         display: flex;
-        flex-flow: column wrap;
+        flex-flow: column nowrap;
 
         a{  
-            flex: 0 0 100%;
+            flex: 0 0 90%;
             color: var(--cor002);
             background-color: var(--cor003);
             
@@ -47,6 +47,11 @@ header{
         
             text-align: center;
             text-decoration: none;
+        }
+
+        a:hover{
+            color: var(--cor002);
+            background-color: black;
         }
     }
 }
@@ -58,21 +63,21 @@ main{
     border-radius: 10px;
 }
 
-@media screen and (min-width: 768px){
+@media screen and (min-width: 470px){
     header{
         display: flex;
-        flex-flow: row nowrap;
+        flex-flow: row wrap;
         justify-content: space-between;
 
         h1{            
-            padding-bottom: 0px;
+            padding-bottom: 10px;
             flex: 0 0 200px;
             
         }
         
         nav{
             display: flex;
-            flex-flow: row wrap;
+            flex-flow: row nowrap;
             align-items: end; 
     
     
@@ -81,7 +86,7 @@ main{
                 flex: 0 0 70px;
                 padding: 5px;
                 border-radius: 5px;
-                margin: 1px;
+                margin: 3px;
             }
         }
     }
