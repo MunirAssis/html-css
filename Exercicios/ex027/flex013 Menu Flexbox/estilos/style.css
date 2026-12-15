@@ -1,0 +1,19 @@
+@charset "UTF-8";
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: lightgray;
+    color: black;
+
+    header{
+        background-color: gray;
+    }
+
+    main{
+        background-color: white;
+
+    }
+}
