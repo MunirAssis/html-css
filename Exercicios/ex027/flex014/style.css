@@ -1,0 +1,51 @@
+@charset "UTF-8";
+
+:root{
+    --cor01: lightgray;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+
+    header{
+        padding: 10px;
+    }
+
+    main{
+        
+        section{    
+            padding: 10px;
+            
+        }
+        
+        section.Flex{  
+            background-color: var(--cor01);
+            article{
+                display: flex;
+                
+                & .midia{
+                    flex: 1 1 400px;
+                }
+                & .text{
+                    flex: 1 1 500px;
+                }
+            }
+            
+            article.midia-text{
+                flex-flow: row wrap-reverse;
+                
+            }
+            article.text-midia{
+                flex-flow: row wrap;
+
+            }
+        }
+    }
+}
