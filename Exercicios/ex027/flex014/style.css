@@ -1,3 +1,4 @@
+
 @charset "UTF-8";
 
 :root{
@@ -14,24 +15,38 @@ body{
     width: 100vw;
     height: 100vh;
 
-    header{
+    .normal{
         padding: 20px;
     }
-
+    
     main{
-        
-        section{    
-            padding: 10px;
-            
-        }
         
         section.Flex{  
             background-color: var(--cor01);
+            display: flex;
+            flex-flow: column wrap;
+            padding: 20px;
+            
             article{
                 display: flex;
+                justify-content: space-between;
+                gap: 10px;
+                
                 
                 & .midia{
-                    flex: 1 1 400px;
+                    flex: 1 1 400px; 
+                    
+                    img{
+                        display: block;
+                        margin: auto; 
+                        width: 300px;
+                    }
+                    iframe{
+                        display: block;
+                        margin: auto; 
+                        width: 90%;
+                        
+                    }
                 }
                 & .text{
                     flex: 1 1 500px;
@@ -44,12 +59,13 @@ body{
             }
             article.text-midia{
                 flex-flow: row wrap;
-
+                
             }
         }
+        
     }
-
-    p{
-        margin: 10px;
+    p, h1, h2{
+        text-align: start;
+        padding-bottom: 10px;
     }
 }
